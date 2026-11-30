@@ -25,42 +25,97 @@ tracks:
     url: /courses/openai/
 
 courses:
-  - slug: agent-skills
+  - slug: cca-f-exam-prep
     track: anthropic
     num: "01"
-    title: "Introduction to agent skills"
-    description: "재사용 가능한 마크다운 지시서(Skill) 만들기 — 생성·설정·멀티 파일·공유·트러블슈팅까지."
-    source: https://anthropic.skilljar.com/introduction-to-agent-skills
+    title: "CCA-F Exam Prep"
+    description: "Claude Certified Architect – Foundations 시험 대비 — 시험 형식·5개 도메인 배점, 모델 선택과 비용 판단, 구조화 출력 검증 루프, 툴·MCP 설계 원칙, Hub & Spoke, 컨텍스트·HITL, Claude Code 훅까지. 다른 강의 정리에 없는 '시험이 판단을 묻는 지점'만 모았습니다."
+    source: https://koding.kr/ebooks/claude-certified-architect-foundations-cca-f-%EC%9E%90%EA%B2%A9%EC%8B%9C%ED%97%98-%EA%B5%90%EC%9E%AC-7oi2kh
+    source_label: "참고 교재 (김재우, 한국어)"
     done: true
     lessons:
       - num: "01"
-        slug: what-are-skills
-        title: "What are skills?"
-        ko: "Skill이란 무엇인가?"
+        slug: what-the-exam-tests
+        title: "What the CCA-F Exam Tests"
+        ko: "CCA-F 시험은 무엇을 묻는가"
       - num: "02"
-        slug: creating-your-first-skill
-        title: "Creating your first skill"
-        ko: "첫 Skill 만들기"
+        slug: model-choice-and-cost
+        title: "Model Choice and Cost Decisions"
+        ko: "모델 선택과 비용 판단"
       - num: "03"
-        slug: configuration-and-multi-file-skills
-        title: "Configuration and multi-file skills"
-        ko: "설정과 멀티 파일 Skill"
+        slug: prompts-and-structured-output
+        title: "Prompts and Structured Output"
+        ko: "프롬프트 설계와 구조화 출력 (도메인 4)"
       - num: "04"
-        slug: skills-vs-other-claude-code-features
-        title: "Skills vs. other Claude Code features"
-        ko: "Skill vs 다른 Claude Code 기능"
+        slug: tool-design-and-mcp
+        title: "Tool Design and MCP Integration"
+        ko: "툴 설계와 MCP 통합 (도메인 2)"
       - num: "05"
-        slug: sharing-skills
-        title: "Sharing skills"
-        ko: "Skill 공유하기"
+        slug: agent-architecture
+        title: "Agent Architecture and Orchestration"
+        ko: "에이전트 아키텍처와 오케스트레이션 (도메인 1)"
       - num: "06"
-        slug: troubleshooting-skills
-        title: "Troubleshooting skills"
-        ko: "트러블슈팅"
+        slug: context-and-reliability
+        title: "Context Management and Reliability"
+        ko: "컨텍스트 관리와 신뢰성 (도메인 5)"
+      - num: "07"
+        slug: claude-code-exam-points
+        title: "Claude Code Exam Points"
+        ko: "Claude Code 시험 포인트 (도메인 3)"
+      - num: "08"
+        slug: two-week-pass-strategy
+        title: "The Two-Week Pass Strategy"
+        ko: "2주 합격 전략 — 합격 후기 분석과 모의고사 플랜"
 
-  - slug: claude-with-the-anthropic-api
+  - slug: introduction-to-subagents
     track: anthropic
     num: "02"
+    title: "Introduction to subagents"
+    description: "Claude Code 서브에이전트 — 격리된 context에서 작업을 위임하는 법, 생성·설계·효과적 활용과 안티패턴까지."
+    source: https://anthropic.skilljar.com/introduction-to-subagents
+    done: true
+    lessons:
+      - num: "01"
+        slug: what-are-subagents
+        title: "What are subagents?"
+        ko: "서브에이전트란?"
+      - num: "02"
+        slug: creating-a-subagent
+        title: "Creating a subagent"
+        ko: "서브에이전트 만들기"
+      - num: "03"
+        slug: designing-effective-subagents
+        title: "Designing effective subagents"
+        ko: "효과적인 서브에이전트 설계"
+      - num: "04"
+        slug: using-subagents-effectively
+        title: "Using subagents effectively"
+        ko: "서브에이전트 잘 활용하기"
+
+  - slug: loop-and-graph-engineering
+    track: agent-engineering
+    num: "01"
+    title: "Loop and Graph Engineering"
+    description: "반복 개선 루프와 작업 그래프의 차이부터 Claude Code·Codex 활용, 형식적 설계 원칙까지."
+    source: https://www.anthropic.com/engineering/building-effective-agents
+    source_label: "대표 참고 자료"
+    done: true
+    lessons:
+      - num: "01"
+        slug: understanding-loops-and-graphs
+        title: "Understanding Loops and Graphs"
+        ko: "Loop와 Graph를 쉽게 이해하기"
+      - num: "02"
+        slug: using-loops-and-graphs
+        title: "Using Loops and Graphs"
+        ko: "Claude Code·Codex에서 사용하는 방법"
+      - num: "03"
+        slug: formal-models-and-design-principles
+        title: "Formal Models and Design Principles"
+        ko: "형식적 모델과 설계 원칙"
+  - slug: claude-with-the-anthropic-api
+    track: anthropic
+    num: "03"
     title: "Building with the Claude API"
     description: "Claude API로 애플리케이션 만들기 — 요청·프롬프트 평가/엔지니어링·도구 사용·RAG·MCP·에이전트 워크플로우까지."
     source: https://anthropic.skilljar.com/claude-with-the-anthropic-api
@@ -111,30 +166,34 @@ courses:
         title: "Final Assessment & Wrap Up"
         ko: "마무리 & 정리"
 
-  - slug: loop-and-graph-engineering
-    track: agent-engineering
-    num: "01"
-    title: "Loop and Graph Engineering"
-    description: "반복 개선 루프와 작업 그래프의 차이부터 Claude Code·Codex 활용, 형식적 설계 원칙까지."
-    source: https://www.anthropic.com/engineering/building-effective-agents
-    source_label: "대표 참고 자료"
+  - slug: introduction-to-model-context-protocol
+    track: anthropic
+    num: "04"
+    title: "Introduction to Model Context Protocol"
+    description: "MCP의 기본 개념과 아키텍처 — MCP client/server, tool discovery, tool execution 흐름까지."
+    source: https://anthropic.skilljar.com/introduction-to-model-context-protocol
     done: true
     lessons:
       - num: "01"
-        slug: understanding-loops-and-graphs
-        title: "Understanding Loops and Graphs"
-        ko: "Loop와 Graph를 쉽게 이해하기"
+        slug: introduction
+        title: "Introduction"
+        ko: "소개"
       - num: "02"
-        slug: using-loops-and-graphs
-        title: "Using Loops and Graphs"
-        ko: "Claude Code·Codex에서 사용하는 방법"
+        slug: hands-on-with-mcp-servers
+        title: "Hands-on with MCP servers"
+        ko: "MCP 서버 실습"
       - num: "03"
-        slug: formal-models-and-design-principles
-        title: "Formal Models and Design Principles"
-        ko: "형식적 모델과 설계 원칙"
+        slug: connecting-with-mcp-clients
+        title: "Connecting with MCP clients"
+        ko: "MCP 클라이언트 연결"
+      - num: "04"
+        slug: assessment-and-wrap-up
+        title: "Assessment and Wrap Up"
+        ko: "평가 & 마무리"
+
   - slug: claude-code-in-action
     track: anthropic
-    num: "03"
+    num: "05"
     title: "Claude Code in Action"
     description: "Claude Code의 동작 원리와 실제 사용법 — tool use, 내장 도구, hooks와 SDK(1~4), 그리고 개편된 강의의 긴 세션 조종, CLAUDE.md, 권한 모드, headless, GitHub Actions, plugin(5~13)까지."
     source: https://anthropic.skilljar.com/claude-code-in-action
@@ -193,91 +252,42 @@ courses:
         title: "Plugins"
         ko: "Plugin — 설정을 팀에 배포하기"
 
-  - slug: introduction-to-model-context-protocol
+  - slug: agent-skills
     track: anthropic
-    num: "04"
-    title: "Introduction to Model Context Protocol"
-    description: "MCP의 기본 개념과 아키텍처 — MCP client/server, tool discovery, tool execution 흐름까지."
-    source: https://anthropic.skilljar.com/introduction-to-model-context-protocol
+    num: "06"
+    title: "Introduction to agent skills"
+    description: "재사용 가능한 마크다운 지시서(Skill) 만들기 — 생성·설정·멀티 파일·공유·트러블슈팅까지."
+    source: https://anthropic.skilljar.com/introduction-to-agent-skills
     done: true
     lessons:
       - num: "01"
-        slug: introduction
-        title: "Introduction"
-        ko: "소개"
+        slug: what-are-skills
+        title: "What are skills?"
+        ko: "Skill이란 무엇인가?"
       - num: "02"
-        slug: hands-on-with-mcp-servers
-        title: "Hands-on with MCP servers"
-        ko: "MCP 서버 실습"
+        slug: creating-your-first-skill
+        title: "Creating your first skill"
+        ko: "첫 Skill 만들기"
       - num: "03"
-        slug: connecting-with-mcp-clients
-        title: "Connecting with MCP clients"
-        ko: "MCP 클라이언트 연결"
+        slug: configuration-and-multi-file-skills
+        title: "Configuration and multi-file skills"
+        ko: "설정과 멀티 파일 Skill"
       - num: "04"
-        slug: assessment-and-wrap-up
-        title: "Assessment and Wrap Up"
-        ko: "평가 & 마무리"
-
-  - slug: claude-101
-    track: anthropic
-    num: "05"
-    title: "Claude 101"
-    description: "Claude를 처음 쓰는 사람을 위한 입문 강의 — Claude의 역할, 기본 대화법, 파일 업로드, 반복 대화와 개인화까지."
-    source: https://anthropic.skilljar.com/claude-101
-    done: true
-    lessons:
-      - num: "01"
-        slug: meet-claude
-        title: "Meet Claude"
-        ko: "Claude 만나보기"
-      - num: "02"
-        slug: troubleshooting-and-ai-fluency
-        title: "Troubleshooting and AI Fluency"
-        ko: "문제 해결과 AI Fluency"
-      - num: "03"
-        slug: claude-desktop-app
-        title: "Claude desktop app"
-        ko: "Claude 데스크톱 앱"
-      - num: "04"
-        slug: projects
-        title: "Projects"
-        ko: "Projects로 작업과 지식 정리하기"
+        slug: skills-vs-other-claude-code-features
+        title: "Skills vs. other Claude Code features"
+        ko: "Skill vs 다른 Claude Code 기능"
       - num: "05"
-        slug: artifacts
-        title: "Artifacts"
-        ko: "Artifacts 만들고 공유하기"
+        slug: sharing-skills
+        title: "Sharing skills"
+        ko: "Skill 공유하기"
       - num: "06"
-        slug: skills
-        title: "Skills"
-        ko: "Skills로 반복 작업 표준화하기"
-      - num: "07"
-        slug: connectors
-        title: "Connectors"
-        ko: "Connectors로 Claude 확장하기"
-      - num: "08"
-        slug: enterprise-search
-        title: "Enterprise Search"
-        ko: "Enterprise Search"
-      - num: "09"
-        slug: research
-        title: "Research"
-        ko: "Research로 깊이 조사하기"
-      - num: "10"
-        slug: use-cases-by-role
-        title: "Use cases by role"
-        ko: "역할별 Claude 활용 사례"
-      - num: "11"
-        slug: more-ways-to-work-with-claude
-        title: "More ways to work with Claude"
-        ko: "Claude를 사용하는 다른 방법들"
-      - num: "12"
-        slug: conclusion-and-certificate
-        title: "What's next?"
-        ko: "정리와 다음 단계"
+        slug: troubleshooting-skills
+        title: "Troubleshooting skills"
+        ko: "트러블슈팅"
 
   - slug: claude-code-101
     track: anthropic
-    num: "06"
+    num: "07"
     title: "Claude Code 101"
     description: "Claude Code 입문 — agentic loop, 설치, explore·plan·code·commit 워크플로우, context 관리, CLAUDE.md, 서브에이전트, MCP, hooks까지."
     source: https://anthropic.skilljar.com/claude-code-101
@@ -332,9 +342,221 @@ courses:
         title: "Hooks"
         ko: "Hooks"
 
+  - slug: model-context-protocol-advanced-topics
+    track: anthropic
+    num: "08"
+    title: "Model Context Protocol: Advanced Topics"
+    description: "MCP 심화 — Sampling·Notifications·Roots 같은 고급 기능과 STDIO·StreamableHTTP 전송, 상태(stateless_http) 트레이드오프."
+    source: https://anthropic.skilljar.com/model-context-protocol-advanced-topics
+    done: true
+    lessons:
+      - num: "01"
+        slug: lets-get-started
+        title: "Let's get started!"
+        ko: "시작하기"
+      - num: "02"
+        slug: sampling
+        title: "Sampling"
+        ko: "Sampling"
+      - num: "03"
+        slug: log-and-progress-notifications
+        title: "Log and progress notifications"
+        ko: "로그·진행 알림"
+      - num: "04"
+        slug: roots
+        title: "Roots"
+        ko: "Roots"
+      - num: "05"
+        slug: json-message-types
+        title: "JSON message types"
+        ko: "JSON 메시지 유형"
+      - num: "06"
+        slug: stdio-transport
+        title: "The STDIO transport"
+        ko: "STDIO 전송"
+      - num: "07"
+        slug: streamablehttp-transport
+        title: "The StreamableHTTP transport"
+        ko: "StreamableHTTP 전송"
+      - num: "08"
+        slug: streamablehttp-in-depth
+        title: "StreamableHTTP in depth"
+        ko: "StreamableHTTP 심화"
+      - num: "09"
+        slug: state-and-streamablehttp-transport
+        title: "State and the StreamableHTTP transport"
+        ko: "상태와 StreamableHTTP 전송"
+      - num: "10"
+        slug: wrapping-up
+        title: "Wrapping up"
+        ko: "정리"
+
+  - slug: ai-fluency-framework-foundations
+    track: anthropic
+    num: "09"
+    title: "AI Fluency: Framework & Foundations"
+    description: "AI와 효과적·효율적·윤리적으로 협업하는 4D 프레임워크(Delegation·Description·Discernment·Diligence)와 생성형 AI 기초."
+    source: https://anthropic.skilljar.com/ai-fluency-framework-foundations
+    done: true
+    lessons:
+      - num: "01"
+        slug: introduction-to-ai-fluency
+        title: "Introduction to AI Fluency"
+        ko: "AI Fluency 소개"
+      - num: "02"
+        slug: why-do-we-need-ai-fluency
+        title: "Why do we need AI Fluency?"
+        ko: "왜 AI Fluency가 필요한가?"
+      - num: "03"
+        slug: the-4d-framework
+        title: "The 4D Framework"
+        ko: "4D 프레임워크"
+      - num: "04"
+        slug: generative-ai-fundamentals
+        title: "Generative AI fundamentals"
+        ko: "생성형 AI 기초"
+      - num: "05"
+        slug: capabilities-and-limitations
+        title: "Capabilities & limitations"
+        ko: "능력과 한계"
+      - num: "06"
+        slug: a-closer-look-at-delegation
+        title: "A closer look at Delegation"
+        ko: "Delegation 자세히 보기"
+      - num: "07"
+        slug: project-planning-and-delegation
+        title: "Project planning and Delegation"
+        ko: "프로젝트 계획과 Delegation"
+      - num: "08"
+        slug: a-closer-look-at-description
+        title: "A closer look at Description"
+        ko: "Description 자세히 보기"
+      - num: "09"
+        slug: effective-prompting-techniques
+        title: "Effective prompting techniques"
+        ko: "효과적인 프롬프트 기법"
+      - num: "10"
+        slug: a-closer-look-at-discernment
+        title: "A closer look at Discernment"
+        ko: "Discernment 자세히 보기"
+      - num: "11"
+        slug: the-description-discernment-loop
+        title: "The Description-Discernment loop"
+        ko: "Description-Discernment 루프"
+      - num: "12"
+        slug: a-closer-look-at-diligence
+        title: "A closer look at Diligence"
+        ko: "Diligence 자세히 보기"
+      - num: "13"
+        slug: conclusion
+        title: "Conclusion"
+        ko: "정리"
+
+  - slug: ai-capabilities-and-limitations
+    track: anthropic
+    num: "10"
+    title: "AI Capabilities and Limitations"
+    description: "생성형 AI를 기계로 이해하기 — 네 가지 속성(Next Token Prediction·Knowledge·Working Memory·Steerability)의 능력↔한계 스펙트럼과 보정된 신뢰."
+    source: https://anthropic.skilljar.com/ai-capabilities-and-limitations
+    done: true
+    lessons:
+      - num: "01"
+        slug: intro-to-ai-capabilities-and-limitations
+        title: "Intro to AI Capabilities and Limitations"
+        ko: "AI 능력과 한계 소개"
+      - num: "02"
+        slug: what-we-mean-by-ai
+        title: "What We Mean by AI"
+        ko: "여기서 말하는 AI란"
+      - num: "03"
+        slug: how-ai-gets-its-character
+        title: "How AI Gets Its Character"
+        ko: "AI는 어떻게 성격을 갖게 되는가"
+      - num: "04"
+        slug: next-token-prediction
+        title: "Next Token Prediction"
+        ko: "다음 토큰 예측"
+      - num: "05"
+        slug: knowledge
+        title: "Knowledge"
+        ko: "지식 (Knowledge)"
+      - num: "06"
+        slug: working-memory
+        title: "Working Memory"
+        ko: "작업 기억 (context window)"
+      - num: "07"
+        slug: steerability
+        title: "Steerability"
+        ko: "조종 가능성 (Steerability)"
+      - num: "08"
+        slug: when-properties-collide
+        title: "When Properties Collide"
+        ko: "속성이 충돌할 때"
+      - num: "09"
+        slug: next-steps
+        title: "Next Steps"
+        ko: "정리와 다음 단계"
+
+  - slug: claude-101
+    track: anthropic
+    num: "11"
+    title: "Claude 101"
+    description: "Claude를 처음 쓰는 사람을 위한 입문 강의 — Claude의 역할, 기본 대화법, 파일 업로드, 반복 대화와 개인화까지."
+    source: https://anthropic.skilljar.com/claude-101
+    done: true
+    lessons:
+      - num: "01"
+        slug: meet-claude
+        title: "Meet Claude"
+        ko: "Claude 만나보기"
+      - num: "02"
+        slug: troubleshooting-and-ai-fluency
+        title: "Troubleshooting and AI Fluency"
+        ko: "문제 해결과 AI Fluency"
+      - num: "03"
+        slug: claude-desktop-app
+        title: "Claude desktop app"
+        ko: "Claude 데스크톱 앱"
+      - num: "04"
+        slug: projects
+        title: "Projects"
+        ko: "Projects로 작업과 지식 정리하기"
+      - num: "05"
+        slug: artifacts
+        title: "Artifacts"
+        ko: "Artifacts 만들고 공유하기"
+      - num: "06"
+        slug: skills
+        title: "Skills"
+        ko: "Skills로 반복 작업 표준화하기"
+      - num: "07"
+        slug: connectors
+        title: "Connectors"
+        ko: "Connectors로 Claude 확장하기"
+      - num: "08"
+        slug: enterprise-search
+        title: "Enterprise Search"
+        ko: "Enterprise Search"
+      - num: "09"
+        slug: research
+        title: "Research"
+        ko: "Research로 깊이 조사하기"
+      - num: "10"
+        slug: use-cases-by-role
+        title: "Use cases by role"
+        ko: "역할별 Claude 활용 사례"
+      - num: "11"
+        slug: more-ways-to-work-with-claude
+        title: "More ways to work with Claude"
+        ko: "Claude를 사용하는 다른 방법들"
+      - num: "12"
+        slug: conclusion-and-certificate
+        title: "What's next?"
+        ko: "정리와 다음 단계"
+
   - slug: introduction-to-claude-cowork
     track: anthropic
-    num: "07"
+    num: "12"
     title: "Introduction to Claude Cowork"
     description: "Claude Cowork 입문 — 위임 개념, 설정과 권한, 작업 패턴, global instructions·projects·skills·plugins, Claude in Chrome·M365, 안전과 공유까지."
     source: https://anthropic.skilljar.com/introduction-to-claude-cowork
@@ -397,189 +619,9 @@ courses:
         title: "Wrap up and next steps"
         ko: "정리와 다음 단계"
 
-  - slug: ai-fluency-framework-foundations
-    track: anthropic
-    num: "08"
-    title: "AI Fluency: Framework & Foundations"
-    description: "AI와 효과적·효율적·윤리적으로 협업하는 4D 프레임워크(Delegation·Description·Discernment·Diligence)와 생성형 AI 기초."
-    source: https://anthropic.skilljar.com/ai-fluency-framework-foundations
-    done: true
-    lessons:
-      - num: "01"
-        slug: introduction-to-ai-fluency
-        title: "Introduction to AI Fluency"
-        ko: "AI Fluency 소개"
-      - num: "02"
-        slug: why-do-we-need-ai-fluency
-        title: "Why do we need AI Fluency?"
-        ko: "왜 AI Fluency가 필요한가?"
-      - num: "03"
-        slug: the-4d-framework
-        title: "The 4D Framework"
-        ko: "4D 프레임워크"
-      - num: "04"
-        slug: generative-ai-fundamentals
-        title: "Generative AI fundamentals"
-        ko: "생성형 AI 기초"
-      - num: "05"
-        slug: capabilities-and-limitations
-        title: "Capabilities & limitations"
-        ko: "능력과 한계"
-      - num: "06"
-        slug: a-closer-look-at-delegation
-        title: "A closer look at Delegation"
-        ko: "Delegation 자세히 보기"
-      - num: "07"
-        slug: project-planning-and-delegation
-        title: "Project planning and Delegation"
-        ko: "프로젝트 계획과 Delegation"
-      - num: "08"
-        slug: a-closer-look-at-description
-        title: "A closer look at Description"
-        ko: "Description 자세히 보기"
-      - num: "09"
-        slug: effective-prompting-techniques
-        title: "Effective prompting techniques"
-        ko: "효과적인 프롬프트 기법"
-      - num: "10"
-        slug: a-closer-look-at-discernment
-        title: "A closer look at Discernment"
-        ko: "Discernment 자세히 보기"
-      - num: "11"
-        slug: the-description-discernment-loop
-        title: "The Description-Discernment loop"
-        ko: "Description-Discernment 루프"
-      - num: "12"
-        slug: a-closer-look-at-diligence
-        title: "A closer look at Diligence"
-        ko: "Diligence 자세히 보기"
-      - num: "13"
-        slug: conclusion
-        title: "Conclusion"
-        ko: "정리"
-
-  - slug: ai-capabilities-and-limitations
-    track: anthropic
-    num: "09"
-    title: "AI Capabilities and Limitations"
-    description: "생성형 AI를 기계로 이해하기 — 네 가지 속성(Next Token Prediction·Knowledge·Working Memory·Steerability)의 능력↔한계 스펙트럼과 보정된 신뢰."
-    source: https://anthropic.skilljar.com/ai-capabilities-and-limitations
-    done: true
-    lessons:
-      - num: "01"
-        slug: intro-to-ai-capabilities-and-limitations
-        title: "Intro to AI Capabilities and Limitations"
-        ko: "AI 능력과 한계 소개"
-      - num: "02"
-        slug: what-we-mean-by-ai
-        title: "What We Mean by AI"
-        ko: "여기서 말하는 AI란"
-      - num: "03"
-        slug: how-ai-gets-its-character
-        title: "How AI Gets Its Character"
-        ko: "AI는 어떻게 성격을 갖게 되는가"
-      - num: "04"
-        slug: next-token-prediction
-        title: "Next Token Prediction"
-        ko: "다음 토큰 예측"
-      - num: "05"
-        slug: knowledge
-        title: "Knowledge"
-        ko: "지식 (Knowledge)"
-      - num: "06"
-        slug: working-memory
-        title: "Working Memory"
-        ko: "작업 기억 (context window)"
-      - num: "07"
-        slug: steerability
-        title: "Steerability"
-        ko: "조종 가능성 (Steerability)"
-      - num: "08"
-        slug: when-properties-collide
-        title: "When Properties Collide"
-        ko: "속성이 충돌할 때"
-      - num: "09"
-        slug: next-steps
-        title: "Next Steps"
-        ko: "정리와 다음 단계"
-
-  - slug: introduction-to-subagents
-    track: anthropic
-    num: "10"
-    title: "Introduction to subagents"
-    description: "Claude Code 서브에이전트 — 격리된 context에서 작업을 위임하는 법, 생성·설계·효과적 활용과 안티패턴까지."
-    source: https://anthropic.skilljar.com/introduction-to-subagents
-    done: true
-    lessons:
-      - num: "01"
-        slug: what-are-subagents
-        title: "What are subagents?"
-        ko: "서브에이전트란?"
-      - num: "02"
-        slug: creating-a-subagent
-        title: "Creating a subagent"
-        ko: "서브에이전트 만들기"
-      - num: "03"
-        slug: designing-effective-subagents
-        title: "Designing effective subagents"
-        ko: "효과적인 서브에이전트 설계"
-      - num: "04"
-        slug: using-subagents-effectively
-        title: "Using subagents effectively"
-        ko: "서브에이전트 잘 활용하기"
-
-  - slug: model-context-protocol-advanced-topics
-    track: anthropic
-    num: "11"
-    title: "Model Context Protocol: Advanced Topics"
-    description: "MCP 심화 — Sampling·Notifications·Roots 같은 고급 기능과 STDIO·StreamableHTTP 전송, 상태(stateless_http) 트레이드오프."
-    source: https://anthropic.skilljar.com/model-context-protocol-advanced-topics
-    done: true
-    lessons:
-      - num: "01"
-        slug: lets-get-started
-        title: "Let's get started!"
-        ko: "시작하기"
-      - num: "02"
-        slug: sampling
-        title: "Sampling"
-        ko: "Sampling"
-      - num: "03"
-        slug: log-and-progress-notifications
-        title: "Log and progress notifications"
-        ko: "로그·진행 알림"
-      - num: "04"
-        slug: roots
-        title: "Roots"
-        ko: "Roots"
-      - num: "05"
-        slug: json-message-types
-        title: "JSON message types"
-        ko: "JSON 메시지 유형"
-      - num: "06"
-        slug: stdio-transport
-        title: "The STDIO transport"
-        ko: "STDIO 전송"
-      - num: "07"
-        slug: streamablehttp-transport
-        title: "The StreamableHTTP transport"
-        ko: "StreamableHTTP 전송"
-      - num: "08"
-        slug: streamablehttp-in-depth
-        title: "StreamableHTTP in depth"
-        ko: "StreamableHTTP 심화"
-      - num: "09"
-        slug: state-and-streamablehttp-transport
-        title: "State and the StreamableHTTP transport"
-        ko: "상태와 StreamableHTTP 전송"
-      - num: "10"
-        slug: wrapping-up
-        title: "Wrapping up"
-        ko: "정리"
-
   - slug: claude-in-amazon-bedrock
     track: anthropic
-    num: "12"
+    num: "13"
     title: "Claude with Amazon Bedrock"
     description: "Amazon Bedrock 고유 부분만 — Bedrock 모델 ID, boto3 bedrock-runtime, inference profile(cross-region), converse API. (일반 API 개념은 Building with the Claude API 참고)"
     source: https://anthropic.skilljar.com/claude-in-amazon-bedrock
@@ -596,7 +638,7 @@ courses:
 
   - slug: claude-with-google-vertex
     track: anthropic
-    num: "13"
+    num: "14"
     title: "Claude with Google Vertex AI"
     description: "Vertex AI 고유 부분만 — Model Garden 활성화·gcloud 인증, anthropic[vertex] SDK, AnthropicVertex 클라이언트, 모델 ID(claude-...@date). (일반 API 개념은 Building with the Claude API 참고)"
     source: https://anthropic.skilljar.com/claude-with-google-vertex
@@ -610,48 +652,6 @@ courses:
         slug: accessing-claude-on-vertex
         title: "Accessing Claude on Vertex AI"
         ko: "Vertex에서 Claude 접속과 요청"
-
-  - slug: cca-f-exam-prep
-    track: anthropic
-    num: "14"
-    title: "CCA-F Exam Prep"
-    description: "Claude Certified Architect – Foundations 시험 대비 — 시험 형식·5개 도메인 배점, 모델 선택과 비용 판단, 구조화 출력 검증 루프, 툴·MCP 설계 원칙, Hub & Spoke, 컨텍스트·HITL, Claude Code 훅까지. 다른 강의 정리에 없는 '시험이 판단을 묻는 지점'만 모았습니다."
-    source: https://koding.kr/ebooks/claude-certified-architect-foundations-cca-f-%EC%9E%90%EA%B2%A9%EC%8B%9C%ED%97%98-%EA%B5%90%EC%9E%AC-7oi2kh
-    source_label: "참고 교재 (김재우, 한국어)"
-    done: true
-    lessons:
-      - num: "01"
-        slug: what-the-exam-tests
-        title: "What the CCA-F Exam Tests"
-        ko: "CCA-F 시험은 무엇을 묻는가"
-      - num: "02"
-        slug: model-choice-and-cost
-        title: "Model Choice and Cost Decisions"
-        ko: "모델 선택과 비용 판단"
-      - num: "03"
-        slug: prompts-and-structured-output
-        title: "Prompts and Structured Output"
-        ko: "프롬프트 설계와 구조화 출력 (도메인 4)"
-      - num: "04"
-        slug: tool-design-and-mcp
-        title: "Tool Design and MCP Integration"
-        ko: "툴 설계와 MCP 통합 (도메인 2)"
-      - num: "05"
-        slug: agent-architecture
-        title: "Agent Architecture and Orchestration"
-        ko: "에이전트 아키텍처와 오케스트레이션 (도메인 1)"
-      - num: "06"
-        slug: context-and-reliability
-        title: "Context Management and Reliability"
-        ko: "컨텍스트 관리와 신뢰성 (도메인 5)"
-      - num: "07"
-        slug: claude-code-exam-points
-        title: "Claude Code Exam Points"
-        ko: "Claude Code 시험 포인트 (도메인 3)"
-      - num: "08"
-        slug: two-week-pass-strategy
-        title: "The Two-Week Pass Strategy"
-        ko: "2주 합격 전략 — 합격 후기 분석과 모의고사 플랜"
 
   - slug: docker-fundamentals-and-production
     track: software-engineering
