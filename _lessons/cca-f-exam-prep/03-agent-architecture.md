@@ -2,7 +2,9 @@
 title: "Agent Architecture and Orchestration"
 title_ko: "에이전트 아키텍처와 오케스트레이션 (도메인 1)"
 course: cca-f-exam-prep
-lesson: 5
+lesson: 3
+redirect_from:
+  - /courses/cca-f-exam-prep/05-agent-architecture/
 tags:
   - CCA-F
   - Agents
@@ -61,7 +63,7 @@ N번 생성해서 최선을 고르는 패턴입니다. 비용이 N배이므로 �
 - 평가 함수의 질이 결과를 좌우합니다. 평가기도 LLM이면 비용이 또 늡니다.
 - 후보 생성 시 temperature를 조금 올려(0.7) 다양성을 줍니다.
 
-레슨 3의 멀티패스 리뷰(한 안을 고쳐 나감)와 구분하세요.
+레슨 6의 멀티패스 리뷰(한 안을 고쳐 나감)와 구분하세요.
 
 ## 계획 → 실행 → 평가
 
@@ -145,7 +147,7 @@ def transfer_tool(args):
     return do_transfer(args)
 ```
 
-system 프롬프트에 "반드시 잔액을 확인한 다음 송금해"라고 적기만 하는 것, temperature 0으로 안정시키기, max_iterations 늘리기는 오답입니다. 레슨 1의 판단 기준 1(반드시 → 결정적 해법)이 여기서 그대로 쓰입니다. 레슨 7의 PreToolUse 훅도 같은 발상입니다.
+system 프롬프트에 "반드시 잔액을 확인한 다음 송금해"라고 적기만 하는 것, temperature 0으로 안정시키기, max_iterations 늘리기는 오답입니다. 레슨 1의 판단 기준 1(반드시 → 결정적 해법)이 여기서 그대로 쓰입니다. 레슨 5의 PreToolUse 훅도 같은 발상입니다.
 
 ## 핸드오프
 
@@ -486,7 +488,7 @@ options = ClaudeAgentOptions(
 
 규칙은 한 줄입니다. **어기면 금전·법률·안전 문제가 생기는가.** 그렇다면 훅입니다.
 
-위 4번 표의 "가로채기(실행 전)" 훅을 스터디 가이드는 `PreToolUse`라는 이름으로 부릅니다. 레슨 7의 PreToolUse와 같은 시점입니다. 구조만 보면 이렇습니다.
+위 4번 표의 "가로채기(실행 전)" 훅을 스터디 가이드는 `PreToolUse`라는 이름으로 부릅니다. 레슨 5의 PreToolUse와 같은 시점입니다. 구조만 보면 이렇습니다.
 
 ```python
 # 의사 코드: 실제 SDK 문법이 아니라 구조만 보여 줍니다

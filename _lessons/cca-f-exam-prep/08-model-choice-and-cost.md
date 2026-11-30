@@ -2,7 +2,9 @@
 title: "Model Choice and Cost Decisions"
 title_ko: "모델 선택과 비용 판단"
 course: cca-f-exam-prep
-lesson: 2
+lesson: 8
+redirect_from:
+  - /courses/cca-f-exam-prep/02-model-choice-and-cost/
 tags:
   - CCA-F
   - Claude Models
@@ -438,7 +440,7 @@ SDK에는 `max_retries` 옵션이 있고, 직접 짤 때는 지터(랜덤 흔들
   <div class="oa-card oa-card--warn"><span class="oa-card__icon">📦</span><span class="oa-card__title">툴 결과</span>호출할 때마다 누적</div>
 </div>
 
-Opus 계열은 최대 1M 토큰까지 받아요. 그렇다고 500K 토큰짜리 사내 문서를 통째로 넣고 질문하면 기대한 답이 안 나올 수 있어요. 창을 넘긴 것이 아니에요(1M 안에 들어가요). 중간에 있는 정보를 놓치는 **Lost in the Middle** 현상과 컨텍스트 열화 때문이에요. 대책은 RAG, 요약, 청크+랭킹이고, 레슨 6에서 다뤄요.
+Opus 계열은 최대 1M 토큰까지 받아요. 그렇다고 500K 토큰짜리 사내 문서를 통째로 넣고 질문하면 기대한 답이 안 나올 수 있어요. 창을 넘긴 것이 아니에요(1M 안에 들어가요). 중간에 있는 정보를 놓치는 **Lost in the Middle** 현상과 컨텍스트 열화 때문이에요. 대책은 RAG, 요약, 청크+랭킹이고, 레슨 7에서 다뤄요.
 
 컨텍스트 윈도우에서 자주 생기는 문제 세 가지예요.
 

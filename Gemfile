@@ -13,6 +13,7 @@ group :jekyll_plugins do
   gem "jekyll-gist"
   gem "jekyll-feed"
   gem "jekyll-include-cache"
+  gem "jekyll-redirect-from"
 end
 
 # Windows / JRuby 호환

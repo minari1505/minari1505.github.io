@@ -2,7 +2,9 @@
 title: "Prompts and Structured Output"
 title_ko: "프롬프트 설계와 구조화 출력 (도메인 4)"
 course: cca-f-exam-prep
-lesson: 3
+lesson: 6
+redirect_from:
+  - /courses/cca-f-exam-prep/03-prompts-and-structured-output/
 tags:
   - CCA-F
   - Prompt Engineering

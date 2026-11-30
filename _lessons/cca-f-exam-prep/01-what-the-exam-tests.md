@@ -120,7 +120,7 @@ tags:
 
 도메인 1·3·4만 합쳐도 전체의 3분의 2예요. 다만 배점이 가장 낮은 도메인 5도 취약하면 그대로 9문항을 잃어요. 모든 도메인에서 "평균 이상"을 목표로 잡는 편이 안전해요.
 
-이 코스의 레슨 2~7은 이 다섯 도메인을 순서대로 다뤄요. 이미 이 사이트의 다른 Anthropic 강의 정리에 있는 내용(API 기본 문법, MCP 서버 만들기, Claude Code 기본 조작 등)은 반복하지 않고, **시험이 판단을 묻는 지점**만 모았어요.
+이 코스의 레슨 3~7은 이 다섯 도메인을 1번부터 순서대로 다뤄요. 레슨 2는 2주 합격 전략, 레슨 8은 모델 선택과 비용이에요. 이미 이 사이트의 다른 Anthropic 강의 정리에 있는 내용(API 기본 문법, MCP 서버 만들기, Claude Code 기본 조작 등)은 반복하지 않고, **시험이 판단을 묻는 지점**만 모았어요.
 
 ## 4. 어떤 시나리오가 나오나
 
@@ -260,7 +260,7 @@ tags:
 
 가장 낮은 도메인이 배점 15%짜리 도메인 5라도 그 장으로 돌아가는 것이 맞아요. 배점 높은 도메인 1만 복습하고 응시하는 것은 오답 선택지예요.
 
-> 시간이 2주 남짓이라면 위 12주 모델 대신 [레슨 8의 2주 플랜 모델](/courses/cca-f-exam-prep/08-two-week-pass-strategy/)을 보세요. 합격 후기를 분석해 평일 2시간 · 주말 4시간 기준으로 다시 짠 계획이에요.
+> 시간이 2주 남짓이라면 위 12주 모델 대신 [레슨 2의 2주 플랜 모델](/courses/cca-f-exam-prep/02-two-week-pass-strategy/)을 보세요. 합격 후기를 분석해 평일 2시간 · 주말 4시간 기준으로 다시 짠 계획이에요.
 
 ## 함께 보면 좋은 자료
 
@@ -269,8 +269,8 @@ tags:
 - [커뮤니티 학습 가이드 (한국어)](https://github.com/paullarionov/claude-certified-architect/blob/main/guide_ko.md): 공식 시험 가이드를 바탕으로 커뮤니티가 정리한 학습 가이드. 이론 정리와 해설이 붙은 연습 문제가 있어요. 공식 자료가 아니라서 이 노트와 숫자가 다른 곳이 있어요(위 2·4번 섹션 참고)
 - claudecertifications.com: 무료 연습문제 25문항
 - [합격자 LLM Wiki](https://github.com/hong-chu/claude-certified-architect-foundations-llm-wiki): 843점으로 합격한 사람이 만든 학습 위키(CC BY 4.0). 도메인별 개념과 "X vs Y" 판단 페이지, 오답 패턴 정리가 있어요
-- [2주 합격 후기 (Medium)](https://medium.com/@yeesun.chu/how-i-passed-the-claude-certified-architect-foundations-cca-f-exam-in-2-weeks-6b967e6effb4): 같은 저자의 공부 방법과 점수 변화. 분석은 [레슨 8](/courses/cca-f-exam-prep/08-two-week-pass-strategy/)에 정리했어요
-- 무료 모의고사: [CyberSkill](https://practice.cyberskill.world/practice/ccaf)(60문항 120분 실전 모드), [CertSafari](https://www.certsafari.com/anthropic/claude-certified-architect-foundations)(435문항, 도메인별 퀴즈). 사이트별 특징과 푸는 순서는 레슨 8의 6번 섹션 참고
+- [2주 합격 후기 (Medium)](https://medium.com/@yeesun.chu/how-i-passed-the-claude-certified-architect-foundations-cca-f-exam-in-2-weeks-6b967e6effb4): 같은 저자의 공부 방법과 점수 변화. 분석은 [레슨 2](/courses/cca-f-exam-prep/02-two-week-pass-strategy/)에 정리했어요
+- 무료 모의고사: [CyberSkill](https://practice.cyberskill.world/practice/ccaf)(60문항 120분 실전 모드), [CertSafari](https://www.certsafari.com/anthropic/claude-certified-architect-foundations)(435문항, 도메인별 퀴즈). 사이트별 특징과 푸는 순서는 레슨 2의 6번 섹션 참고
 - MCP 공식 사양: [modelcontextprotocol.io](https://modelcontextprotocol.io/)
 
 커뮤니티 가이드가 꼽은 공식 문서를 기술별로 묶으면 이래요. 레슨을 읽다가 원문이 필요할 때 찾아가는 용도예요.
