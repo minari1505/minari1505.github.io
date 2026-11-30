@@ -864,6 +864,10 @@ courses:
         slug: early-opportunity-progression-application
         title: "Early Opportunity Progression Application"
         ko: "초기 기회 진전 실습"
+      - num: "08"
+        slug: consultative-practice-quiz-solutions
+        title: "OpenAI Consultative Solutions Final Assessment Review"
+        ko: "실전 문제 풀이 — Consultative Solutions"
 
   - slug: openai-technical-practitioner
     track: openai
@@ -897,6 +901,10 @@ courses:
         slug: security-governance-and-data
         title: "Security, Governance & Data"
         ko: "보안·거버넌스·데이터"
+      - num: "07"
+        slug: technical-practice-quiz-solutions
+        title: "OpenAI Technical Practitioner Final Assessment Review"
+        ko: "실전 문제 풀이 — Technical Practitioner"
 
   - slug: chatgpt-solutions
     track: openai
@@ -926,6 +934,10 @@ courses:
         slug: selling-chatgpt-application-practice
         title: "Selling ChatGPT Application Practice"
         ko: "ChatGPT 판매 실전 연습"
+      - num: "06"
+        slug: chatgpt-solutions-practitioner-final-exam
+        title: "ChatGPT Solutions Practitioner Final Exam"
+        ko: "실전 문제 풀이 — ChatGPT Solutions Final Exam"
 
   - slug: codex-solutions
     track: openai
@@ -955,6 +967,10 @@ courses:
         slug: selling-codex-application-practice
         title: "Selling Codex Application Practice"
         ko: "Codex 영업 실전 연습"
+      - num: "06"
+        slug: codex-solutions-practitioner-final-exam
+        title: "Codex Solutions Practitioner Final Exam"
+        ko: "실전 문제 풀이 — Codex Solutions Final Exam"
 
   - slug: chatgpt-deployment
     track: openai
@@ -996,6 +1012,10 @@ courses:
         slug: deploying-chatgpt-practice-application
         title: "Deploying ChatGPT Practice Application"
         ko: "배포 실전 연습"
+      - num: "09"
+        slug: chatgpt-deployment-final-exam-review
+        title: "ChatGPT Deployment Practitioner Final Exam Review"
+        ko: "실전 문제 풀이 — ChatGPT Deployment Final Exam"
 
   - slug: codex-deployment
     track: openai
@@ -1066,6 +1086,10 @@ courses:
         slug: cyber-lab-northstar-financial
         title: "Cyber Lab - Northstar Financial"
         ko: "사이버 랩 — Northstar Financial"
+      - num: "07"
+        slug: cyber-deployment-final-exam-review
+        title: "OpenAI Cyber Practitioner Final Exam Review"
+        ko: "실전 문제 풀이 — Cyber Deployment Final Exam"
 
   - slug: openai-cyber-solutions
     track: openai
@@ -1087,6 +1111,10 @@ courses:
         slug: daybreak-solution-routing-and-access-paths
         title: "Daybreak solution routing and access paths"
         ko: "Daybreak 솔루션 라우팅과 접근 경로"
+      - num: "04"
+        slug: cyber-solutions-final-exam-review
+        title: "OpenAI Cyber Solutions Practitioner Final Exam"
+        ko: "실전 문제 풀이 — Cyber Solutions Final Exam"
 
   - slug: openai-advanced-cyber-deployment
     track: openai
