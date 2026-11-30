@@ -17,7 +17,6 @@ author_profile: false
   </header>
 
   <p class="course-count">전체 {{ tcourses.size }}개 강의 중 <strong>{{ tdone.size }}개</strong> 정리 완료</p>
-  <p>이곳의 정리 완료는 블로그 노트 작성 상태입니다. PartnerU 수강 완료·배지 발급 상태와는 별개입니다. <a href="{{ '/courses/openai/remaining-programs-study-guide/' | relative_url }}">남은 3개 Program 학습 정리와 복습 12문항 →</a></p>
 
   <div class="course-grid">
     {% for c in tcourses %}
@@ -36,3 +35,4 @@ author_profile: false
     {% endfor %}
   </div>
 </div>
+
