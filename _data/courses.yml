@@ -39,33 +39,33 @@ courses:
         title: "What the CCA-F Exam Tests"
         ko: "CCA-F 시험은 무엇을 묻는가"
       - num: "02"
-        slug: model-choice-and-cost
-        title: "Model Choice and Cost Decisions"
-        ko: "모델 선택과 비용 판단"
+        slug: two-week-pass-strategy
+        title: "The Two-Week Pass Strategy"
+        ko: "2주 합격 전략 — 합격 후기 분석과 모의고사 플랜"
       - num: "03"
-        slug: prompts-and-structured-output
-        title: "Prompts and Structured Output"
-        ko: "프롬프트 설계와 구조화 출력 (도메인 4)"
+        slug: agent-architecture
+        title: "Agent Architecture and Orchestration"
+        ko: "에이전트 아키텍처와 오케스트레이션 (도메인 1)"
       - num: "04"
         slug: tool-design-and-mcp
         title: "Tool Design and MCP Integration"
         ko: "툴 설계와 MCP 통합 (도메인 2)"
       - num: "05"
-        slug: agent-architecture
-        title: "Agent Architecture and Orchestration"
-        ko: "에이전트 아키텍처와 오케스트레이션 (도메인 1)"
-      - num: "06"
-        slug: context-and-reliability
-        title: "Context Management and Reliability"
-        ko: "컨텍스트 관리와 신뢰성 (도메인 5)"
-      - num: "07"
         slug: claude-code-exam-points
         title: "Claude Code Exam Points"
         ko: "Claude Code 시험 포인트 (도메인 3)"
+      - num: "06"
+        slug: prompts-and-structured-output
+        title: "Prompts and Structured Output"
+        ko: "프롬프트 설계와 구조화 출력 (도메인 4)"
+      - num: "07"
+        slug: context-and-reliability
+        title: "Context Management and Reliability"
+        ko: "컨텍스트 관리와 신뢰성 (도메인 5)"
       - num: "08"
-        slug: two-week-pass-strategy
-        title: "The Two-Week Pass Strategy"
-        ko: "2주 합격 전략 — 합격 후기 분석과 모의고사 플랜"
+        slug: model-choice-and-cost
+        title: "Model Choice and Cost Decisions"
+        ko: "모델 선택과 비용 판단"
 
   - slug: introduction-to-subagents
     track: anthropic
