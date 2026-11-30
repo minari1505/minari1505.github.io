@@ -819,6 +819,14 @@ courses:
         slug: real-world-openai-solutions
         title: "Real World OpenAI Solutions"
         ko: "실전 OpenAI 솔루션"
+      - num: "14"
+        slug: mission-knowledge-check
+        title: "OpenAI’s Mission and Customer Relevance: Knowledge Check"
+        ko: "실전 문제 풀이 — 미션과 고객 가치"
+      - num: "15"
+        slug: foundational-final-exam-review
+        title: "OpenAI Foundational Knowledge Final Exam"
+        ko: "실전 문제 풀이 — Final Exam 20문항 해설"
 
   - slug: openai-consultative-solutions
     track: openai
@@ -1096,6 +1104,10 @@ courses:
         slug: lab-set-up-codex-security
         title: "Lab: Set Up Codex Security"
         ko: "랩: Codex Security 설정 준비"
+      - num: "03"
+        slug: orientation-knowledge-check
+        title: "Advanced Cyber Deployment Orientation Knowledge Check"
+        ko: "실전 문제 풀이"
 
   - slug: partner-portal-admin
     track: openai
