@@ -194,3 +194,73 @@ lesson: 2
 - 빠진 게 있으면 **Stopped + blocker + 해결 담당자**. 우회·빌린 자격 증명은 절대 금지.
 - 이 랩에선 **스캔하지 않고**, 훈련 앱은 **로컬에만** 둔다.
 - L1의 "실행 전에 이해하고 승인받아라"가 L2에서 실제 체크리스트가 됐다.
+
+## Learner Guide 보완 — 실제 도구·신원·접근 확인 순서
+
+코스에 첨부된 **Set Up Codex Security Learner Guide 11쪽**을 함께 읽고 정리한 세부 절차예요. 아래 버전·model·예산은 **2026년 11월 30일에 확인한 강의 자료의 기준**이며, 실제 환경을 확인한 결과로 적은 것은 아니에요.
+
+### 1. 준비할 도구와 훈련 앱
+
+| 항목 | Learner Guide의 기준 |
+|---|---|
+| 개발 도구 | Git, GitHub CLI, npm, Python **3.11 이상** |
+| Node.js | **22.13 이상**, 22.22 이상 권장 또는 지원되는 Node 24/26 release |
+| Security CLI | 최신 **@openai/codex-security** 또는 승인된 npx 실행 |
+| 훈련 앱 | 강의의 cleansed Node.js 앱. nodejs-goof의 교육용 사본 |
+| 먼저 읽을 파일 | README, routes, tests, SECURITY.md |
+| 앱에서 찾을 것 | 구체적인 asset·untrusted entry point·trust boundary 각 1개 |
+
+훈련 앱은 public answer material·과거 solution hint·unsafe tutorial·무관한 workflow를 제거한 사본이라고 설명돼요. SECURITY.md는 의도적으로 불완전하고, dependency-free legitimate-behavior test가 포함돼 있어요. **파일을 열어 읽는 것과 앱을 실행하는 것은 구분해요.** 이 Setup lab에서는 실행·네트워크 노출·scan을 하지 않아요.
+
+### 2. 세 인증 경로를 구분하기
+
+| 실행 경로 | 확인할 신원과 접근 |
+|---|---|
+| **Local Security CLI** | 승인된 ChatGPT sign-in과 Codex Security feature entitlement |
+| **GitHub Actions** | 승인된 GitHub 신원·workflow 권한과 별도의 masked repository API-key secret |
+| **선택적인 native hosted Codex Security Review** | 연결되고 entitlement가 있는 workspace. 별도의 Actions API key와 구분 |
+
+ChatGPT에 로그인했다는 사실이 Codex Security entitlement나 GitHub Actions용 API key를 대신하지 않아요. **ChatGPT session이나 token을 runner에 복사하지 않는 것**이 guide의 명시적인 경계예요.
+
+Guide는 후속 hosted 실습용으로 owner-approved **gpt-5.6-terra API key**, 참가자당 약 **$15의 승인된 usage headroom**, masked **CODEX_SECURITY_API_KEY** repository secret을 안내해요. $15는 **계획용 추정치**이며 보장된 총비용이나 강제 spending cap이 아니에요.
+
+### 3. Security CLI를 어떤 순서로 확인하나
+
+Guide의 흐름은 **설치된 버전과 명령 확인 → 승인된 신원으로 sign-in → 실제 session 상태 확인**이에요.
+
+| 목적 | Guide의 명령 표기 |
+|---|---|
+| 설치 버전 확인 | codex-security --version |
+| 지원 명령 확인 | codex-security --help |
+| CLI 정보 확인 | codex-security info --json |
+| 승인된 ChatGPT sign-in | codex-security login |
+| 실제 local session 확인 | codex-security login status |
+
+Guide에는 global 설치가 불가능할 때 **npx --yes @openai/codex-security@latest**를 codex-security 대신 사용하는 경로도 있어요. 대체 설치·실행 경로 역시 조직의 승인 범위 안에서 사용해야 해요.
+
+승인된 local workflow가 API key를 사용하는 경우에는 **codex-security login --with-api-key**로 표준 입력을 받을 수 있다고 설명해요. 이는 ChatGPT sign-in을 대체하는 local identity 경로예요. key를 명령 문자열·화면·훈련 저장소에 넣지 않으며, 후속 예제가 **--auth chatgpt**를 요구하면 사용하는 신원도 그 예제와 맞춰 확인해요.
+
+### 4. GitHub 로그인 성공과 workflow 권한은 다른 확인
+
+**gh auth status**로 승인된 계정과 해당 repository의 접근을 확인해요. HTTPS로 .github/workflows/를 생성·갱신할 때는 별도의 workflow OAuth scope가 필요할 수 있어요.
+
+Guide는 소유자와 조직이 해당 workflow를 명시적으로 승인한 경우에만 다음 **대안 중 하나**를 사용하도록 해요.
+
+| 현재 상태 | Guide가 제시하는 경로 |
+|---|---|
+| 승인된 GitHub session이 없음 | gh auth login --scopes workflow |
+| 올바른 계정으로 로그인했지만 승인된 scope가 없음 | gh auth refresh --scopes workflow |
+
+두 명령은 연속 실행 순서가 아니에요. 계정 상태에 따라 선택하는 대안이에요. 승인된 scope를 확인한 뒤에도 key나 token 값을 출력하거나 다른 신원을 빌리지 않아요.
+
+이미 승인·구성된 **SSH transport**를 사용하는 Git push는 OAuth workflow scope에 의존하지 않지만, Issues·Actions·reviewed PR용 CLI 권한은 따로 확인해야 해요. Guide는 이 lab에서 새 SSH key·remote 변경·조직 정책 변경으로 해결하지 않도록 해요.
+
+승인된 **fine-grained token**을 쓰는 경우에는 gh run watch가 지원되지 않는다는 제한도 안내돼요. 이 경우 후속 lab의 정확한 Actions run을 웹 UI에서 관찰하는 경로를 설명해요. 토큰을 노출하거나 교환하는 우회 절차가 아니에요.
+
+### 5. 제출 전 근거를 읽는 법
+
+Setup의 목적은 scan 결과를 만드는 것이 아니라 **실제 준비 상태를 근거로 기록하는 것**이에요. 충족하지 못한 전제 조건은 Stopped와 blocker·담당자로 남겨요.
+
+Guide p.5는 **이 Setup lab에는 finding이 필요하지 않다**고 명시하지만, p.11 Quick Check에는 **real unresolved source-backed finding**을 언급하는 문장도 있어요. 두 위치의 문구가 완전히 일치하지 않으므로 그 문장을 근거로 Setup에서 scan을 시작하지 않아요. 이 lab의 no-scan 경계를 유지하고, finding 요구의 적용 단계가 불분명하면 reviewer에게 확인할 항목으로 남겨요.
+
+원문: [Set Up Codex Security Learner Guide — 코스 PDF viewer](https://openai-partneru.sana.ai/pdf?courseId=8bv5gBeJAqJc&elementUrlId=4a83fe40-bb17-4c42-a05f-2d1db4f5a080), 특히 p.2–5, p.7–11.
