@@ -1,11 +1,11 @@
 ---
 title: "Codex Solutions Practitioner Final Exam"
-title_ko: "Codex Solutions Practitioner 최종 평가 해설"
+title_ko: "실전 문제 풀이 — Codex Solutions Final Exam 20문항"
 course: codex-solutions
-lesson: 7
+lesson: 6
 ---
 
-# Codex Solutions Practitioner 최종 평가 해설
+# 실전 문제 풀이 — Codex Solutions Practitioner Final Exam
 
 Sana에서 20문항을 순서대로 제출하고 공식 해설을 확인했습니다. **정답 20/20, 100%**로 통과했습니다. 아래 선택지 번호는 화면에 나온 순서이며, 공식 해설은 한국어로 옮겼습니다.
 

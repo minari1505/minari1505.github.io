@@ -1,8 +1,8 @@
 ---
 title: "ChatGPT Deployment Practitioner Final Exam Review"
-title_ko: "ChatGPT Deployment Practitioner 기말 퀴즈 해설"
-course: openai-chatgpt-deployment
-lesson: 1
+title_ko: "실전 문제 풀이 — ChatGPT Deployment Final Exam 20문항"
+course: chatgpt-deployment
+lesson: 9
 ---
 
 # ChatGPT Deployment Practitioner 기말 퀴즈 해설

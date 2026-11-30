@@ -1,11 +1,11 @@
 ---
 title: "ChatGPT Solutions Practitioner Final Exam"
-title_ko: "ChatGPT Solutions Practitioner 기말 퀴즈 해설"
+title_ko: "실전 문제 풀이 — ChatGPT Solutions Final Exam 20문항"
 course: chatgpt-solutions
 lesson: 6
 ---
 
-# ChatGPT Solutions Practitioner 기말 퀴즈 해설
+# 실전 문제 풀이 — ChatGPT Solutions Practitioner Final Exam
 
 Sana에서 각 문항을 제출하고 공식 해설을 확인했습니다. **20문항 모두 정답(20/20, 100%)**입니다. 번호는 화면에 표시된 선택지 순서입니다.
 
