@@ -230,32 +230,32 @@ Guide의 흐름은 **설치된 버전과 명령 확인 → 승인된 신원으�
 
 | 목적 | Guide의 명령 표기 |
 |---|---|
-| 설치 버전 확인 | codex-security --version |
-| 지원 명령 확인 | codex-security --help |
-| CLI 정보 확인 | codex-security info --json |
-| 승인된 ChatGPT sign-in | codex-security login |
-| 실제 local session 확인 | codex-security login status |
+| 설치 버전 확인 | `codex-security --version` |
+| 지원 명령 확인 | `codex-security --help` |
+| CLI 정보 확인 | `codex-security info --json` |
+| 승인된 ChatGPT sign-in | `codex-security login` |
+| 실제 local session 확인 | `codex-security login status` |
 
-Guide에는 global 설치가 불가능할 때 **npx --yes @openai/codex-security@latest**를 codex-security 대신 사용하는 경로도 있어요. 대체 설치·실행 경로 역시 조직의 승인 범위 안에서 사용해야 해요.
+Guide에는 global 설치가 불가능할 때 `npx --yes @openai/codex-security@latest`를 codex-security 대신 사용하는 경로도 있어요. 대체 설치·실행 경로 역시 조직의 승인 범위 안에서 사용해야 해요.
 
-승인된 local workflow가 API key를 사용하는 경우에는 **codex-security login --with-api-key**로 표준 입력을 받을 수 있다고 설명해요. 이는 ChatGPT sign-in을 대체하는 local identity 경로예요. key를 명령 문자열·화면·훈련 저장소에 넣지 않으며, 후속 예제가 **--auth chatgpt**를 요구하면 사용하는 신원도 그 예제와 맞춰 확인해요.
+승인된 local workflow가 API key를 사용하는 경우에는 `codex-security login --with-api-key`로 표준 입력을 받을 수 있다고 설명해요. 이는 ChatGPT sign-in을 대체하는 local identity 경로예요. key를 명령 문자열·화면·훈련 저장소에 넣지 않으며, 후속 예제가 `--auth chatgpt`를 요구하면 사용하는 신원도 그 예제와 맞춰 확인해요.
 
 ### 4. GitHub 로그인 성공과 workflow 권한은 다른 확인
 
-**gh auth status**로 승인된 계정과 해당 repository의 접근을 확인해요. HTTPS로 .github/workflows/를 생성·갱신할 때는 별도의 workflow OAuth scope가 필요할 수 있어요.
+`gh auth status`로 승인된 계정과 해당 repository의 접근을 확인해요. HTTPS로 .github/workflows/를 생성·갱신할 때는 별도의 workflow OAuth scope가 필요할 수 있어요.
 
 Guide는 소유자와 조직이 해당 workflow를 명시적으로 승인한 경우에만 다음 **대안 중 하나**를 사용하도록 해요.
 
 | 현재 상태 | Guide가 제시하는 경로 |
 |---|---|
-| 승인된 GitHub session이 없음 | gh auth login --scopes workflow |
-| 올바른 계정으로 로그인했지만 승인된 scope가 없음 | gh auth refresh --scopes workflow |
+| 승인된 GitHub session이 없음 | `gh auth login --scopes workflow` |
+| 올바른 계정으로 로그인했지만 승인된 scope가 없음 | `gh auth refresh --scopes workflow` |
 
 두 명령은 연속 실행 순서가 아니에요. 계정 상태에 따라 선택하는 대안이에요. 승인된 scope를 확인한 뒤에도 key나 token 값을 출력하거나 다른 신원을 빌리지 않아요.
 
 이미 승인·구성된 **SSH transport**를 사용하는 Git push는 OAuth workflow scope에 의존하지 않지만, Issues·Actions·reviewed PR용 CLI 권한은 따로 확인해야 해요. Guide는 이 lab에서 새 SSH key·remote 변경·조직 정책 변경으로 해결하지 않도록 해요.
 
-승인된 **fine-grained token**을 쓰는 경우에는 gh run watch가 지원되지 않는다는 제한도 안내돼요. 이 경우 후속 lab의 정확한 Actions run을 웹 UI에서 관찰하는 경로를 설명해요. 토큰을 노출하거나 교환하는 우회 절차가 아니에요.
+승인된 **fine-grained token**을 쓰는 경우에는 `gh run watch`가 지원되지 않는다는 제한도 안내돼요. 이 경우 후속 lab의 정확한 Actions run을 웹 UI에서 관찰하는 경로를 설명해요. 토큰을 노출하거나 교환하는 우회 절차가 아니에요.
 
 ### 5. 제출 전 근거를 읽는 법
 
