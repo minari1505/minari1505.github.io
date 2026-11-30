@@ -995,7 +995,7 @@ courses:
     title: "Codex Deployment Practitioner"
     description: "Codex 운영 모델, 개발 워크플로우 매핑, 보안·리뷰 통제, 고급 통합 (9 steps)."
     source: https://openai-partneru.sana.ai/program/9b23459e-9443-4943-a81b-e93211b8303a
-    done: false
+    done: true
     lessons:
       - num: "01"
         slug: codex-deployment-operating-model
@@ -1021,6 +1021,10 @@ courses:
         slug: advanced-codex-lab-coding-task-tracker
         title: "Advanced Codex Lab - Coding Task Tracker"
         ko: "고급 Codex 실습 — 할 일 관리 API"
+      - num: "07"
+        slug: advanced-codex-lab-enterprise-rollout-design
+        title: "Advanced Codex Lab - Enterprise Rollout Design"
+        ko: "고급 Codex 실습 — Enterprise Rollout Design"
 
   - slug: openai-cyber-deployment
     track: openai
