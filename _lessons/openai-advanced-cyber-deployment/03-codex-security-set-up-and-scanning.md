@@ -8,7 +8,7 @@ redirect_from:
   - /courses/openai-advanced-cyber-deployment/04-codex-security-set-up-and-scanning/
 ---
 
-[PartnerU 원문 강의](https://openai-partneru.sana.ai/program/4660340f-67ef-4e01-a926-4752cbe72a0f/s/Yd3QNSEKky1d/file:TcCmdGjtNzAD) · [지식 점검 6문항 공식 해설](/courses/openai-advanced-cyber-deployment/04-orientation-knowledge-check/#scanning-checks)
+[PartnerU 원문 강의](https://openai-partneru.sana.ai/program/4660340f-67ef-4e01-a926-4752cbe72a0f/s/Yd3QNSEKky1d/file:TcCmdGjtNzAD) · [지식 점검 6문항 공식 해설](/courses/openai-advanced-cyber-deployment/05-orientation-knowledge-check/#scanning-checks) · [스캔 결과 검토와 방어 패치 승인 랩](/courses/openai-advanced-cyber-deployment/04-lab-scan-and-approve-one-security-fix/)
 
 ## 학습 목표
 
