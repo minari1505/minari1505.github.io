@@ -2,7 +2,9 @@
 title: "Advanced Cyber Deployment Orientation Knowledge Check"
 title_ko: "실전 문제 풀이 — 오리엔테이션 지식 점검"
 course: openai-advanced-cyber-deployment
-lesson: 3
+lesson: 4
+redirect_from:
+  - /courses/openai-advanced-cyber-deployment/03-orientation-knowledge-check/
 ---
 
 OpenAI PartnerU의 **Advanced Cyber Deployment: Orientation, Use Cases and Deployment Readiness** 과정에서 제출한 지식 점검 5문항을 정리했다. 각 문항은 Sana에 제출한 뒤 표시된 정답 및 공식 피드백을 확인했다.
