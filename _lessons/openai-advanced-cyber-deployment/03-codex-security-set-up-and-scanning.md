@@ -2,7 +2,9 @@
 title: "Advanced Cyber Deployment: Codex Security Set-up and Scanning"
 title_ko: "Codex Security 설정과 스캔 — 어디서, 어떻게, 얼마나 깊게, 결과는 어떻게 읽나"
 course: openai-advanced-cyber-deployment
-lesson: 4
+lesson: 3
+redirect_from:
+  - /courses/openai-advanced-cyber-deployment/04-codex-security-set-up-and-scanning/
 ---
 
 ## 학습 목표
