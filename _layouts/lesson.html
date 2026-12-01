@@ -47,6 +47,32 @@ layout: default
 
     <div class="lesson-body">
       {{ content }}
+      {% if page.lesson == total %}
+        {% assign reviews = "openai-foundational-knowledge,openai-advanced-cyber-deployment,chatgpt-deployment,openai-consultative-solutions,openai-technical-practitioner,chatgpt-solutions,codex-solutions,openai-cyber-deployment,openai-cyber-solutions" | split: "," %}
+        {% if reviews contains page.course %}
+          <section aria-labelledby="lesson-knowledge-checks">
+            <h2 id="lesson-knowledge-checks">레슨별 확인 문제와 복습</h2>
+            <p>레슨을 펼치면 문제와 정답을 볼 수 있습니다. 각 레슨에 기록된 보기 분석과 해설도 함께 표시됩니다. 실습 레슨의 복습 문항은 위 시험 결과에 포함하지 않습니다.</p>
+            {% for source_lesson in course_lessons %}
+              {% if source_lesson.lesson >= page.lesson %}{% continue %}{% endif %}
+              {% if page.course == "openai-advanced-cyber-deployment" and source_lesson.lesson == 1 %}{% continue %}{% endif %}
+              {% assign question_marker = '<details class="oa-quiz">' %}
+              {% assign fragments = source_lesson.content | split: question_marker %}
+              {% assign question_count = fragments | size | minus: 1 %}
+              {% if question_count > 0 %}
+                <details class="oa-quiz">
+                  <summary>{{ source_lesson.title_ko | default: source_lesson.title | escape }} · {{ question_count }}문항</summary>
+                  <p><a href="{{ source_lesson.url | relative_url }}">레슨 본문 보기</a></p>
+                  {% for fragment in fragments offset:1 %}
+                    {% assign question = fragment | split: '</details>' | first %}
+                    <details class="oa-quiz">{{ question }}</details>
+                  {% endfor %}
+                </details>
+              {% endif %}
+            {% endfor %}
+          </section>
+        {% endif %}
+      {% endif %}
     </div>
 
     <nav class="lesson-pager">
