@@ -1141,8 +1141,12 @@ courses:
         title: "Codex Security Set-up and Scanning"
         ko: "Codex Security 설정과 스캔"
       - num: "04"
+        slug: lab-scan-and-approve-one-security-fix
+        title: "Lab: Scan and Approve One Security Fix"
+        ko: "랩: 스캔 결과 검토와 방어 패치 승인"
+      - num: "05"
         slug: orientation-knowledge-check
-        title: "Advanced Cyber Deployment Orientation Knowledge Check"
+        title: "Advanced Cyber Deployment Knowledge Checks"
         ko: "실전 문제 풀이"
 
   - slug: partner-portal-admin
