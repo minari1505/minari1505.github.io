@@ -11,7 +11,7 @@ OpenAI PartnerU의 **OpenAI Foundational Knowledge - Final Exam**을 브라우�
 
 [1번](#question-1) · [2번](#question-2) · [3번](#question-3) · [4번](#question-4) · [5번](#question-5) · [6번](#question-6) · [7번](#question-7) · [8번](#question-8) · [9번](#question-9) · [10번](#question-10) · [11번](#question-11) · [12번](#question-12) · [13번](#question-13) · [14번](#question-14) · [15번](#question-15) · [16번](#question-16) · [17번](#question-17) · [18번](#question-18) · [19번](#question-19) · [20번](#question-20)
 
-## 1번. 미션은 고객의 성공을 보장하는가? {: #question-1}
+<h2 id="question-1">1번. 미션은 고객의 성공을 보장하는가?</h2>
 
 **문제:** 고객이 OpenAI의 미션이 자기 사업에 어떤 의미인지, 성공을 보장하는지 묻는다. 가장 적절한 답은?
 
@@ -34,7 +34,7 @@ OpenAI PartnerU의 **OpenAI Foundational Knowledge - Final Exam**을 브라우�
 
 **누적 정답률:** 1/1 · 100%
 
-## 2번. 모니터링이 기록 변경을 감지하면? {: #question-2}
+<h2 id="question-2">2번. 모니터링이 기록 변경을 감지하면?</h2>
 
 **문제:** 읽기 전용 요약 작업이 기록 변경을 시사하는 모니터링 플래그 후 중단됐다. 관리자는 무엇을 해야 하나?
 
@@ -57,7 +57,7 @@ OpenAI PartnerU의 **OpenAI Foundational Knowledge - Final Exam**을 브라우�
 
 **누적 정답률:** 2/2 · 100%
 
-## 3번. AI 도구를 샀으니 전사 혁신? {: #question-3}
+<h2 id="question-3">3번. AI 도구를 샀으니 전사 혁신?</h2>
 
 **문제:** “최신 AI 도구를 샀으니 혁신이 뒤따라야 한다”고 말하는 경영진에게 먼저 정의하도록 도울 것은?
 
@@ -80,7 +80,7 @@ OpenAI PartnerU의 **OpenAI Foundational Knowledge - Final Exam**을 브라우�
 
 **누적 정답률:** 3/3 · 100%
 
-## 4번. “어떤 모델을 써야 하나요?” {: #question-4}
+<h2 id="question-4">4번. “어떤 모델을 써야 하나요?”</h2>
 
 **문제:** 고객이 “어떤 모델을 써야 하나요?”라고 묻는다. 가장 좋은 첫 응답은?
 
@@ -103,7 +103,7 @@ OpenAI PartnerU의 **OpenAI Foundational Knowledge - Final Exam**을 브라우�
 
 **누적 정답률:** 4/4 · 100%
 
-## 5번. 여러 AI 패턴이 있는 지원 워크플로 {: #question-5}
+<h2 id="question-5">5번. 여러 AI 패턴이 있는 지원 워크플로</h2>
 
 **문제:** 지원 시스템이 제품 정보를 검색해 답변을 작성하고 요청을 분류하며 대화를 요약한다. 어떻게 설명할까?
 
@@ -126,7 +126,7 @@ OpenAI PartnerU의 **OpenAI Foundational Knowledge - Final Exam**을 브라우�
 
 **누적 정답률:** 5/5 · 100%
 
-## 6번. 고객 클라우드 앱과 OpenAI 호스팅 AI {: #question-6}
+<h2 id="question-6">6번. 고객 클라우드 앱과 OpenAI 호스팅 AI</h2>
 
 **문제:** 리테일러 앱은 고객 클라우드에서 실행되고 OpenAI 호스팅 AI 서비스에 연결된다. 이를 어떻게 설명할까?
 
@@ -149,7 +149,7 @@ OpenAI PartnerU의 **OpenAI Foundational Knowledge - Final Exam**을 브라우�
 
 **누적 정답률:** 6/6 · 100%
 
-## 7번. 가장 에이전트다운 워크플로 {: #question-7}
+<h2 id="question-7">7번. 가장 에이전트다운 워크플로</h2>
 
 **문제:** 가장 명확하게 에이전트형 워크플로인 사례는?
 
@@ -172,7 +172,7 @@ OpenAI PartnerU의 **OpenAI Foundational Knowledge - Final Exam**을 브라우�
 
 **누적 정답률:** 7/7 · 100%
 
-## 8번. 직원 연구·엔지니어링·고객 AI {: #question-8}
+<h2 id="question-8">8번. 직원 연구·엔지니어링·고객 AI</h2>
 
 **문제:** 조직이 직원 연구 지원, 엔지니어링 지원, 고객 대면 AI를 원한다. 포트폴리오 탐색의 적절한 시작은?
 
@@ -195,7 +195,7 @@ OpenAI PartnerU의 **OpenAI Foundational Knowledge - Final Exam**을 브라우�
 
 **누적 정답률:** 8/8 · 100%
 
-## 9번. 출시 노트만으로 고객 업데이트 작성 {: #question-9}
+<h2 id="question-9">9번. 출시 노트만으로 고객 업데이트 작성</h2>
 
 **문제:** 첨부된 출시 노트에만 근거해 기업 고객용 차분하고 전문적인 150단어 업데이트를 작성하고 마지막에 행동 하나를 제시하라는 요청이다. 좋은 프롬프트는?
 
@@ -218,7 +218,7 @@ OpenAI PartnerU의 **OpenAI Foundational Knowledge - Final Exam**을 브라우�
 
 **누적 정답률:** 9/9 · 100%
 
-## 10번. 테스트 통과가 Codex 수정의 출시 준비를 증명할까? {: #question-10}
+<h2 id="question-10">10번. 테스트 통과가 Codex 수정의 출시 준비를 증명할까?</h2>
 
 **문제:** Codex가 만든 예약 수정이 로직 테스트와 예약 여정 하나를 통과했다. 무엇을 결론 내릴 수 있나?
 
@@ -241,7 +241,7 @@ OpenAI PartnerU의 **OpenAI Foundational Knowledge - Final Exam**을 브라우�
 
 **누적 정답률:** 10/10 · 100%
 
-## 11번. 더 싼 API 모델의 총비용 비교 {: #question-11}
+<h2 id="question-11">11번. 더 싼 API 모델의 총비용 비교</h2>
 
 **문제:** 주문 추출 API에서 요청 단가가 더 낮은 모델을 썼지만 수정이 필요한 레코드가 늘었다. 어떻게 비교해야 하나?
 
@@ -264,7 +264,7 @@ OpenAI PartnerU의 **OpenAI Foundational Knowledge - Final Exam**을 브라우�
 
 **누적 정답률:** 11/11 · 100%
 
-## 12번. 지원팀 과부하를 들었을 때 첫 단계 {: #question-12}
+<h2 id="question-12">12번. 지원팀 과부하를 들었을 때 첫 단계</h2>
 
 **문제:** 고객이 지원팀이 과부하라고 한다. OpenAI 솔루션 추천 전에 무엇부터 할까?
 
@@ -287,7 +287,7 @@ OpenAI PartnerU의 **OpenAI Foundational Knowledge - Final Exam**을 브라우�
 
 **누적 정답률:** 12/12 · 100%
 
-## 13번. 대화형 탐색과 정해진 조사 과업 {: #question-13}
+<h2 id="question-13">13번. 대화형 탐색과 정해진 조사 과업</h2>
 
 **문제:** 분석가가 대화로 주제를 탐색한 뒤 승인된 자료를 바탕으로 정해진 조사 브리프를 위임하고 완성본을 검토한다. 적절한 도구 선택은?
 
@@ -310,7 +310,7 @@ OpenAI PartnerU의 **OpenAI Foundational Knowledge - Final Exam**을 브라우�
 
 **누적 정답률:** 13/13 · 100%
 
-## 14번. 의사결정에 민감한 법률 요약의 책임 {: #question-14}
+<h2 id="question-14">14번. 의사결정에 민감한 법률 요약의 책임</h2>
 
 **문제:** 법무팀이 중요한 의사결정에 AI 요약을 쓰려 한다. 책임을 어떻게 나눌까?
 
@@ -333,7 +333,7 @@ OpenAI PartnerU의 **OpenAI Foundational Knowledge - Final Exam**을 브라우�
 
 **누적 정답률:** 14/14 · 100%
 
-## 15번. RAG가 항상 정답을 보장하는가? {: #question-15}
+<h2 id="question-15">15번. RAG가 항상 정답을 보장하는가?</h2>
 
 **문제:** 고객이 RAG를 쓰면 답변이 항상 정확해진다고 말한다. 적절한 설명은?
 
@@ -356,7 +356,7 @@ OpenAI PartnerU의 **OpenAI Foundational Knowledge - Final Exam**을 브라우�
 
 **누적 정답률:** 15/15 · 100%
 
-## 16번. 실시간 음성·계절성 대량 사용·민감 데이터 {: #question-16}
+<h2 id="question-16">16번. 실시간 음성·계절성 대량 사용·민감 데이터</h2>
 
 **문제:** AI 서비스가 실시간 음성, 계절적 대량 트래픽, 민감 데이터를 처리해야 한다. 어떻게 평가할까?
 
@@ -379,7 +379,7 @@ OpenAI PartnerU의 **OpenAI Foundational Knowledge - Final Exam**을 브라우�
 
 **누적 정답률:** 16/16 · 100%
 
-## 17번. 환불 승인 에이전트의 경계 {: #question-17}
+<h2 id="question-17">17번. 환불 승인 에이전트의 경계</h2>
 
 **문제:** 고객은 에이전트가 환불을 승인하길 원하지만 예외·권한·에스컬레이션이 불명확하다. 먼저 할 일은?
 
@@ -402,7 +402,7 @@ OpenAI PartnerU의 **OpenAI Foundational Knowledge - Final Exam**을 브라우�
 
 **누적 정답률:** 17/17 · 100%
 
-## 18번. 오픈웨이트 모델과 개인정보 {: #question-18}
+<h2 id="question-18">18번. 오픈웨이트 모델과 개인정보</h2>
 
 **문제:** 고객이 개인정보와 데이터 거주성에 항상 최선이라고 생각해 오픈웨이트 모델을 요청한다. 적절한 답은?
 
@@ -425,7 +425,7 @@ OpenAI PartnerU의 **OpenAI Foundational Knowledge - Final Exam**을 브라우�
 
 **누적 정답률:** 18/18 · 100%
 
-## 19번. 데스크톱에서 시작한 클라우드 작업의 파일·로그인 접근 {: #question-19}
+<h2 id="question-19">19번. 데스크톱에서 시작한 클라우드 작업의 파일·로그인 접근</h2>
 
 **문제:** ChatGPT Work 클라우드 작업이 열려 있는 로컬 스프레드시트와 로그인된 로컬 브라우저를 사용하리라 기대한다. 무엇을 해야 하나?
 
@@ -448,7 +448,7 @@ OpenAI PartnerU의 **OpenAI Foundational Knowledge - Final Exam**을 브라우�
 
 **누적 정답률:** 19/19 · 100%
 
-## 20번. 병원 자동화 사례의 절감 시간 해석 {: #question-20}
+<h2 id="question-20">20번. 병원 자동화 사례의 절감 시간 해석</h2>
 
 **문제:** 병원이 50개가 넘는 자동화(송장·라우팅·응답 등)를 통해 약 6만 시간을 절감했다고 보고했다. 송장 처리만의 효과는 어떻게 해석해야 하나?
 
