@@ -48,7 +48,7 @@ layout: default
     <div class="lesson-body">
       {{ content }}
       {% if page.lesson == total %}
-        {% assign reviews = "openai-foundational-knowledge,openai-advanced-cyber-deployment,chatgpt-deployment,openai-consultative-solutions,openai-technical-practitioner,chatgpt-solutions,codex-solutions,openai-cyber-deployment,openai-cyber-solutions" | split: "," %}
+        {% assign reviews = "openai-foundational-knowledge,openai-advanced-cyber-deployment,chatgpt-deployment,openai-consultative-solutions,openai-technical-practitioner,chatgpt-solutions,codex-solutions,codex-deployment,openai-cyber-deployment,openai-cyber-solutions" | split: "," %}
         {% if reviews contains page.course %}
           <section aria-labelledby="lesson-knowledge-checks">
             <h2 id="lesson-knowledge-checks">레슨별 확인 문제와 복습</h2>
