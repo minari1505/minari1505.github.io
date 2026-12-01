@@ -54,7 +54,7 @@ layout: default
             <h2 id="lesson-knowledge-checks">레슨별 확인 문제와 복습</h2>
             <p>레슨을 펼치면 문제와 정답을 볼 수 있습니다. 각 레슨에 기록된 보기 분석과 해설도 함께 표시됩니다. 실습 레슨의 복습 문항은 위 시험 결과에 포함하지 않습니다.</p>
             {% for source_lesson in course_lessons %}
-              {% if source_lesson.lesson >= page.lesson %}{% continue %}{% endif %}
+              {% if source_lesson.lesson >= page.lesson or source_lesson.checks_in_final_review %}{% continue %}{% endif %}
               {% if page.course == "openai-advanced-cyber-deployment" and source_lesson.lesson == 1 %}{% continue %}{% endif %}
               {% assign question_marker = '<details class="oa-quiz">' %}
               {% assign fragments = source_lesson.content | split: question_marker %}
