@@ -2,14 +2,15 @@
 title: "Advanced Cyber Deployment Knowledge Checks"
 title_ko: "실전 문제 풀이 — 오리엔테이션과 설정·스캔"
 course: openai-advanced-cyber-deployment
-lesson: 4
+lesson: 5
 redirect_from:
   - /courses/openai-advanced-cyber-deployment/03-orientation-knowledge-check/
+  - /courses/openai-advanced-cyber-deployment/04-orientation-knowledge-check/
 ---
 
 Sana에 제출한 오리엔테이션 **5/5**와 설정·스캔 **6/6**, 총 **11/11 문항 정답(100%)**의 해설입니다. 보기 번호는 해당 응시 화면의 순서입니다.
 
-[오리엔테이션 5문항](#orientation-checks) · [설정·스캔 6문항](#scanning-checks)
+[오리엔테이션 5문항](#orientation-checks) · [설정·스캔 6문항](#scanning-checks) · [스캔 결과 검토 랩의 제출 기준](/courses/openai-advanced-cyber-deployment/04-lab-scan-and-approve-one-security-fix/)
 
 <h2 id="orientation-checks">오리엔테이션 지식 점검 5문항</h2>
 
