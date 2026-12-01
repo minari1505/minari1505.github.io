@@ -1140,6 +1140,10 @@ courses:
         slug: orientation-knowledge-check
         title: "Advanced Cyber Deployment Orientation Knowledge Check"
         ko: "실전 문제 풀이"
+      - num: "04"
+        slug: codex-security-set-up-and-scanning
+        title: "Codex Security Set-up and Scanning"
+        ko: "Codex Security 설정과 스캔"
 
   - slug: partner-portal-admin
     track: openai
