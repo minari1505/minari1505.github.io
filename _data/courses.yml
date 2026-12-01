@@ -1053,6 +1053,10 @@ courses:
         slug: advanced-codex-lab-enterprise-rollout-design
         title: "Advanced Codex Lab - Enterprise Rollout Design"
         ko: "고급 Codex 실습 — Enterprise Rollout Design"
+      - num: "08"
+        slug: codex-deployment-final-exam-review
+        title: "Codex Deployment Practitioner Final Exam Review"
+        ko: "실전 문제 풀이 — Codex Deployment Final Exam 20문항"
 
   - slug: openai-cyber-deployment
     track: openai
