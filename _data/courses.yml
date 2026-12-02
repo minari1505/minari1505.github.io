@@ -1165,3 +1165,36 @@ courses:
         slug: partneru-admin-training
         title: "PartnerU Admin Training"
         ko: "PartnerU 관리자 교육"
+
+  - slug: openai-ai-foundations
+    track: openai
+    num: "13"
+    title: "AI Foundations"
+    description: "ChatGPT 입문 — 대규모 언어 모델의 특성, 프롬프트 작성과 CLEAR 검토, 파일·검색·개인화, 책임 있는 사용을 하나의 업무 예시로 연습합니다."
+    source: https://openai-partneru.sana.ai/program/eb5a4440-3ac0-4937-b2da-c7f5b637ee8e
+    done: true
+    lessons:
+      - num: "01"
+        slug: introduction
+        title: "Introduction"
+        ko: "입문 — 하나의 업무로 ChatGPT 연습하기"
+      - num: "02"
+        slug: large-language-models
+        title: "Large Language Models"
+        ko: "대규모 언어 모델 — 생성의 원리와 사람 검토"
+      - num: "03"
+        slug: prompting-and-evaluation
+        title: "Prompting and Evaluation"
+        ko: "프롬프트 작성과 CLEAR 검토"
+      - num: "04"
+        slug: add-context
+        title: "Add Context"
+        ko: "맥락 추가 — 파일·검색·반복 설정"
+      - num: "05"
+        slug: responsible-use
+        title: "Responsible Use"
+        ko: "책임 있는 사용 — 업무·정보·검토"
+      - num: "06"
+        slug: recap-and-knowledge-checks
+        title: "Recap and Knowledge Checks"
+        ko: "실전 문제 풀이"
