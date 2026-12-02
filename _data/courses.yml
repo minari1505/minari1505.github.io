@@ -1165,3 +1165,13 @@ courses:
         slug: partneru-admin-training
         title: "PartnerU Admin Training"
         ko: "PartnerU 관리자 교육"
+
+  - slug: openai-foundational-knowledge-2
+    track: openai
+    num: "13"
+    title: "OpenAI Foundational Knowledge (신규)"
+    description: "AI Foundations → Applied AI Foundations → Agents and Workflows 3개 코스와 코스별 평가 (7 steps). 02번 [Legacy] 과정과 다른 프로그램."
+    source: https://openai-partneru.sana.ai/program/eb5a4440-3ac0-4937-b2da-c7f5b637ee8e
+    source_label: "원문 프로그램 (PartnerU, 로그인 필요)"
+    done: false
+    lessons: []
