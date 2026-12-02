@@ -1,6 +1,6 @@
 ---
 title: "Recap and Knowledge Checks"
-title_ko: "실전 문제 풀이"
+title_ko: "AI Foundations — 강의 안 확인 활동"
 course: openai-ai-foundations
 lesson: 6
 ---
